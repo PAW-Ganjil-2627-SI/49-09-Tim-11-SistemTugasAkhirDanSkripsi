@@ -24,6 +24,7 @@ class DatabaseSeeder extends Seeder
         $this->call ([
             MahasiswaSeeder::class,
             TopikSeeder::class,
+            RuangSidangSeeder::class,
         ]);
     }
 }
