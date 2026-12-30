@@ -25,6 +25,7 @@ class DatabaseSeeder extends Seeder
             MahasiswaSeeder::class,
             TopikSeeder::class,
             RuangSidangSeeder::class,
+            DosenSeeder::class,
         ]);
     }
 }
